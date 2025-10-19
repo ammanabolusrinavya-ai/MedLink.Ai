@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "celestial-feat-471804-f6",
+  "private_key_id": "90e748c07fe8b16d8aa79832906aa2b49afc46e3",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDTLBxpQ5YLMTwJ\nsBhpQZaXA4tVqA3jvs1il25MOpQlIc33eOLaGarRW8H+OIlMWWv7LjmR9B1YhqVX\nUYvBX7NqNqMGmjTFCcjhDwzQvmJInVDxGyI2hTnJyfRNCh0c7fyV3S3WGYzan8fC\nsOIbjXDlo4tcxv3FPq3hCU3XQIyzWFrjfrP5Z7g+qJz4z/RPQU7e2l5kWCbEHEZ1\nuiUXz85HQHQSKAuRiquVcj6dpspzyVvf1hbVTAPOydqRYx7yzNrx1WVx4jHTrjjz\n6yWsZlSfWKa04Ni/ryTCFFfcRDeTMbRhqbFpIz6/PuL4FJZWaJLCfNvYPs0r4NVN\n424Vr40LAgMBAAECggEANNAu6Nqo33K4T7n1WPm41lriEZGeq6tQBYzW3oS2AVVj\nhDV9Esvhj0uyCEkOeYRRv7evWUPixP2jw2NXHw02u2Ufv6p4cSEB1tujOl+rB/sk\nP7CoDVejfMaf7VaOsmoIxlhTOt0X/6N/W79ORVLJ/fy5gYIY/Kgw53uitqdjqQSG\nq3Hn9vTsC6HCcrvzEh5fNkDS3q/5r2cbpmztiGN7XK3bIHQ9tZrrI1w3RMsEiXnf\n5NTrM+lYddjnfdVNUTjptLZ18tJV6iDFisco3IG/00and42sd2XZWIxjXBqZK4FL\nqdMxRViYcrjNfkbPhuqrS/b8ENC60aCY7A+CYf64dQKBgQD+kDS4EYFiFTetumFm\ntxw4VRwzT+ppSYyPtXXngMC+jld+5RkzWX3yWJQB68Jqk+xmQEgetmNpANS2lY2b\nA+fN/+Sfo99OKCMdyq8pElUNhhUkL+RoUFOjEn5SbcvciFxGhdSvoFtSLvny0GeE\nF156oZKUzDq/h6/qah6CiEQwjQKBgQDUXTasOoplfaspApcKQzXxgQDpzwNoyaaC\nOXeeifJVoypLURG3RgLLRevmypS4pN9N58NijscMuZ2/gRbOszQxMcGf8roGIDCD\nrmunNBMxk1kxWGZnl/gezgn+BUE1jDps7XHLeiRx/XLYob91KhVwH3FNNjCWlNrP\nb+z1tl7J9wKBgGJ5Vmt+GhbfLlK+Lr+VRg1knywaVgu0r/NHtvx/ChCs75ve9Aix\nLc96BIdZtDOWVXSYmU2IMJyF/cNDxyuYLyu5Oa+nrNKHJE56AZhZxx0cKUF+ZVUU\n/cWveb5ZSutctJVzX/swhSMdmQMdK24lvB6kMhftiSxeSObddj/4hqhhAoGBAKPD\n2kSIxG8tsQ9oEuf0GqZJkFW9sWhekQw9mtRklr+ZmyUHuHy3/bGaEyggMv4NDrM6\nNf9MEY3rmg2zU85EfcwuDZ32BaRxsFfr6tK/IsoJUi/udtIObGX9B9GfZcEQiYG0\nvhtm7rIE/Eq4uTd2I6AabzpWvrNwyShMrNRzNbfTAoGBALfItBG6AxoSRA0c60T2\nADi3dpPnvzH4lEEH77BI9SN9KDvcVyllntoiuP6l7K9w1Xmvy8BkiHlFqZA8hqbq\nxskGir8SOA5wIkm3nO67joU7IYyz1Ed3VC0W0HvfKF64O9T2DerrkJiOVzaQVm8a\n7UOBcf6QVJ0OFyWsIuvXGlRk\n-----END PRIVATE KEY-----\n",
+  "client_email": "medlink-voicenote-service@celestial-feat-471804-f6.iam.gserviceaccount.com",
+  "client_id": "101613585704941649936",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/medlink-voicenote-service%40celestial-feat-471804-f6.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

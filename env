@@ -1,0 +1,6 @@
+# .env file
+DATABASE_URL="postgresql://postgres:your_password@localhost/medlink_db"
+SECRET_KEY="3bd80199890ce734c97aa0dc7c30a29794507cfa7aa9c30d12b383def568cc83"
+ALGORITHM="HS256"
+ACCESS_TOKEN_EXPIRE_MINUTES=30
+GOOGLE_APPLICATION_CREDENTIALS="C:\PRACHETH FILES\NHETIS Hackathon\Backend\celestial-feat-471804-f6-90e748c07fe8.json"
